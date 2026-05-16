@@ -4,7 +4,7 @@
     {
       "pair": {
         "reference": "../bitmaps_reference/Entire_document_1024px.png",
-        "test": "../bitmaps_test/20260516-180036/Entire_document_1024px.png",
+        "test": "../bitmaps_test/20260516-183126/Entire_document_1024px.png",
         "selector": "document",
         "fileName": "Entire_document_1024px.png",
         "label": "Entire document",
@@ -30,7 +30,7 @@
     {
       "pair": {
         "reference": "../bitmaps_reference/Entire_document_1200px.png",
-        "test": "../bitmaps_test/20260516-180036/Entire_document_1200px.png",
+        "test": "../bitmaps_test/20260516-183126/Entire_document_1200px.png",
         "selector": "document",
         "fileName": "Entire_document_1200px.png",
         "label": "Entire document",
@@ -48,7 +48,7 @@
           },
           "rawMisMatchPercentage": 0.15916503587736464,
           "misMatchPercentage": "0.16",
-          "analysisTime": 31
+          "analysisTime": 37
         }
       },
       "status": "pass"
@@ -56,7 +56,7 @@
     {
       "pair": {
         "reference": "../bitmaps_reference/Header_tag_1024px.png",
-        "test": "../bitmaps_test/20260516-180036/Header_tag_1024px.png",
+        "test": "../bitmaps_test/20260516-183126/Header_tag_1024px.png",
         "selector": "header",
         "fileName": "Header_tag_1024px.png",
         "label": "Header tag",
@@ -74,7 +74,7 @@
           },
           "rawMisMatchPercentage": 0,
           "misMatchPercentage": "0.00",
-          "analysisTime": 7
+          "analysisTime": 17
         }
       },
       "status": "pass"
@@ -82,7 +82,7 @@
     {
       "pair": {
         "reference": "../bitmaps_reference/Header_tag_1200px.png",
-        "test": "../bitmaps_test/20260516-180036/Header_tag_1200px.png",
+        "test": "../bitmaps_test/20260516-183126/Header_tag_1200px.png",
         "selector": "header",
         "fileName": "Header_tag_1200px.png",
         "label": "Header tag",
@@ -100,7 +100,7 @@
           },
           "rawMisMatchPercentage": 0,
           "misMatchPercentage": "0.00",
-          "analysisTime": 14
+          "analysisTime": 10
         }
       },
       "status": "pass"
@@ -108,7 +108,7 @@
     {
       "pair": {
         "reference": "../bitmaps_reference/Nav_tag_1024px.png",
-        "test": "../bitmaps_test/20260516-180036/Nav_tag_1024px.png",
+        "test": "../bitmaps_test/20260516-183126/Nav_tag_1024px.png",
         "selector": "nav",
         "fileName": "Nav_tag_1024px.png",
         "label": "Nav tag",
@@ -126,7 +126,7 @@
           },
           "rawMisMatchPercentage": 0,
           "misMatchPercentage": "0.00",
-          "analysisTime": 8
+          "analysisTime": 5
         }
       },
       "status": "pass"
@@ -134,7 +134,7 @@
     {
       "pair": {
         "reference": "../bitmaps_reference/Nav_tag_1200px.png",
-        "test": "../bitmaps_test/20260516-180036/Nav_tag_1200px.png",
+        "test": "../bitmaps_test/20260516-183126/Nav_tag_1200px.png",
         "selector": "nav",
         "fileName": "Nav_tag_1200px.png",
         "label": "Nav tag",
@@ -152,7 +152,7 @@
           },
           "rawMisMatchPercentage": 0,
           "misMatchPercentage": "0.00",
-          "analysisTime": 11
+          "analysisTime": 13
         }
       },
       "status": "pass"
@@ -160,7 +160,7 @@
     {
       "pair": {
         "reference": "../bitmaps_reference/Link_with_data-qa_hover_1024px.png",
-        "test": "../bitmaps_test/20260516-180036/Link_with_data-qa_hover_1024px.png",
+        "test": "../bitmaps_test/20260516-183126/Link_with_data-qa_hover_1024px.png",
         "selector": "[data-qa=\"nav-hover\"]",
         "fileName": "Link_with_data-qa_hover_1024px.png",
         "label": "Link with data-qa_hover",
@@ -184,7 +184,7 @@
     {
       "pair": {
         "reference": "../bitmaps_reference/Link_with_data-qa_hover_1200px.png",
-        "test": "../bitmaps_test/20260516-180036/Link_with_data-qa_hover_1200px.png",
+        "test": "../bitmaps_test/20260516-183126/Link_with_data-qa_hover_1200px.png",
         "selector": "[data-qa=\"nav-hover\"]",
         "fileName": "Link_with_data-qa_hover_1200px.png",
         "label": "Link with data-qa_hover",
@@ -208,7 +208,7 @@
     {
       "pair": {
         "reference": "../bitmaps_reference/Link_with_class_is-active_1024px.png",
-        "test": "../bitmaps_test/20260516-180036/Link_with_class_is-active_1024px.png",
+        "test": "../bitmaps_test/20260516-183126/Link_with_class_is-active_1024px.png",
         "selector": "a.is-active",
         "fileName": "Link_with_class_is-active_1024px.png",
         "label": "Link with class_is-active",
@@ -226,7 +226,7 @@
           },
           "rawMisMatchPercentage": 0,
           "misMatchPercentage": "0.00",
-          "analysisTime": 5
+          "analysisTime": 1
         }
       },
       "status": "pass"
@@ -234,7 +234,7 @@
     {
       "pair": {
         "reference": "../bitmaps_reference/Link_with_class_is-active_1200px.png",
-        "test": "../bitmaps_test/20260516-180036/Link_with_class_is-active_1200px.png",
+        "test": "../bitmaps_test/20260516-183126/Link_with_class_is-active_1200px.png",
         "selector": "a.is-active",
         "fileName": "Link_with_class_is-active_1200px.png",
         "label": "Link with class_is-active",
@@ -252,7 +252,7 @@
           },
           "rawMisMatchPercentage": 0,
           "misMatchPercentage": "0.00",
-          "analysisTime": 4
+          "analysisTime": 2
         }
       },
       "status": "pass"
@@ -260,7 +260,7 @@
     {
       "pair": {
         "reference": "../bitmaps_reference/Main_tag_1024px.png",
-        "test": "../bitmaps_test/20260516-180036/Main_tag_1024px.png",
+        "test": "../bitmaps_test/20260516-183126/Main_tag_1024px.png",
         "selector": "main",
         "fileName": "Main_tag_1024px.png",
         "label": "Main tag",
@@ -278,7 +278,7 @@
           },
           "rawMisMatchPercentage": 0.19815488565488568,
           "misMatchPercentage": "0.20",
-          "analysisTime": 33
+          "analysisTime": 26
         }
       },
       "status": "pass"
@@ -286,7 +286,7 @@
     {
       "pair": {
         "reference": "../bitmaps_reference/Main_tag_1200px.png",
-        "test": "../bitmaps_test/20260516-180036/Main_tag_1200px.png",
+        "test": "../bitmaps_test/20260516-183126/Main_tag_1200px.png",
         "selector": "main",
         "fileName": "Main_tag_1200px.png",
         "label": "Main tag",
@@ -304,7 +304,7 @@
           },
           "rawMisMatchPercentage": 0.1690921690921691,
           "misMatchPercentage": "0.17",
-          "analysisTime": 28
+          "analysisTime": 35
         }
       },
       "status": "pass"
@@ -312,7 +312,7 @@
     {
       "pair": {
         "reference": "../bitmaps_reference/Card_with_data-qa_card_1024px.png",
-        "test": "../bitmaps_test/20260516-180036/Card_with_data-qa_card_1024px.png",
+        "test": "../bitmaps_test/20260516-183126/Card_with_data-qa_card_1024px.png",
         "selector": "[data-qa=\"card\"]",
         "fileName": "Card_with_data-qa_card_1024px.png",
         "label": "Card with data-qa_card",
@@ -330,7 +330,7 @@
           },
           "rawMisMatchPercentage": 0.29901960784313725,
           "misMatchPercentage": "0.30",
-          "analysisTime": 11
+          "analysisTime": 25
         }
       },
       "status": "pass"
@@ -338,7 +338,7 @@
     {
       "pair": {
         "reference": "../bitmaps_reference/Card_with_data-qa_card_1200px.png",
-        "test": "../bitmaps_test/20260516-180036/Card_with_data-qa_card_1200px.png",
+        "test": "../bitmaps_test/20260516-183126/Card_with_data-qa_card_1200px.png",
         "selector": "[data-qa=\"card\"]",
         "fileName": "Card_with_data-qa_card_1200px.png",
         "label": "Card with data-qa_card",
@@ -356,7 +356,7 @@
           },
           "rawMisMatchPercentage": 0.29901960784313725,
           "misMatchPercentage": "0.30",
-          "analysisTime": 9
+          "analysisTime": 19
         }
       },
       "status": "pass"
